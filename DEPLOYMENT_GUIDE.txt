@@ -1,0 +1,16 @@
+PROJECT PASSPORT v0.1
+
+1. In Netlify, open the existing site.
+2. Confirm Forms > Form detection is enabled.
+3. Open Deploys.
+4. Drag the entire unzipped project-passport-v0.1 folder into the manual deploy area.
+5. Wait until Published.
+6. Open https://projectstudentpassaport.com.
+7. Test /student and submit one response.
+8. Confirm the response appears under Forms.
+
+Expected forms:
+- student-survey
+- parent-survey
+- counselor-survey
+- trade-survey
